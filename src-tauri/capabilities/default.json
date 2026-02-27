@@ -1,0 +1,32 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default desktop capabilities for FlowPilot",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "sql:default",
+    "sql:allow-execute",
+    "shell:default",
+    "fs:default",
+    "fs:allow-read-dir",
+    "fs:allow-read-text-file",
+    "fs:allow-exists",
+    "fs:allow-stat",
+    {
+      "identifier": "fs:scope",
+      "allow": [
+        { "path": "$HOME/.claude/skills/**" },
+        { "path": "$HOME/.codex/skills/**" },
+        { "path": "$HOME/.gemini/skills/**" },
+        { "path": "$HOME/.config/opencode/skills/**" },
+        { "path": "$HOME/.cc-switch/skills/**" },
+        { "path": "$HOME/.claude/projects/**" },
+        { "path": "$HOME/.codex/sessions/**" },
+        { "path": "$HOME/.gemini/antigravity/**" }
+      ]
+    },
+    "dialog:default",
+    "notification:default"
+  ]
+}

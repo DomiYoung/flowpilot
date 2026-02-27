@@ -1,0 +1,11 @@
+{
+  "servers": [
+    {
+      "name": "Vite Frontend (FlowPilot)",
+      "command": "/opt/homebrew/bin/pnpm",
+      "args": ["dev"],
+      "cwd": "/Users/jinjia/projects/flowpilot",
+      "url": "http://localhost:1420"
+    }
+  ]
+}
